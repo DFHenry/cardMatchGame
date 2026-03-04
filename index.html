@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="./css/style.css">
+    <script src="./js/gamelogic.js"></script>
+</head>
+<body>
+    <header>
+        <h1>DAVE'S REALLY GREAT* MEMORY MATCH GAME!</h1>
+    </header>
+
+    <div id="win">
+        <h2>WINNER!</h2>
+    </div>
+    <button id="playButton" onclick="StartGame()">Play Game!</button>
+    <main id="mainCon">
+        <div id="playArea">
+            <div class="cardRowGrid" id="cardRow0">
+                           
+                <div class="cardContainer" id="card0">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+
+                    </div>
+                    <div id="cardInner0" class="cardContainerInner">
+                        <div id="cardBack0" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront0" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardContainer" id="card1">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+
+                    <div id="cardInner1" class="cardContainerInner">
+                        <div id="cardBack1" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront1" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardContainer" id="card2">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+
+                    <div id="cardInner2" class="cardContainerInner">
+                        <div id="cardBack2" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront2" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardContainer" id="card3">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+
+                    <div id="cardInner3" class="cardContainerInner">
+                        <div id="cardBack3" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront3" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardContainer" id="card4">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+
+                    <div id="cardInner4" class="cardContainerInner">
+                        <div id="cardBack4" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront4" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardContainer" id="card5">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+
+                    <div id="cardInner5" class="cardContainerInner">
+                        <div id="cardBack5" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront5" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardContainer" id="card6">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+
+                    <div id="cardInner6" class="cardContainerInner">
+                        <div id="cardBack6" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront6" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardContainer" id="card7">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+                
+                    <div id="cardInner7" class="cardContainerInner">
+                        <div id="cardBack7" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront7" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="cardRowGrid" id="cardRow1">
+                           
+                <div class="cardContainer" id="card8">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+
+                    <div id="cardInner8" class="cardContainerInner">
+                        <div id="cardBack8" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront8" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardContainer" id="card9">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+
+                    <div id="cardInner9" class="cardContainerInner">
+                        <div id="cardBack9" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront9" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardContainer" id="card10">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+
+                    <div id="cardInner10" class="cardContainerInner">
+                        <div id="cardBack10" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront10" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardContainer" id="card11">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+
+                    <div id="cardInner11" class="cardContainerInner">
+                        <div id="cardBack11" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront11" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardContainer" id="card12">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+
+                    <div id="cardInner12" class="cardContainerInner">
+                        <div id="cardBack12" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront12" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardContainer" id="card13">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+
+                    <div id="cardInner13" class="cardContainerInner">
+                        <div id="cardBack13" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront13" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardContainer" id="card14">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+
+                    <div id="cardInner14" class="cardContainerInner">
+                        <div id="cardBack14" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront14" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardContainer" id="card15">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+
+                    <div id="cardInner15" class="cardContainerInner">
+                        <div id="cardBack15" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront15" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="cardRowGrid" id="cardRow2">
+                           
+                <div class="cardContainer" id="card16">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+
+                    </div>
+                    <div id="cardInner16" class="cardContainerInner">
+                        <div id="cardBack16" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront16" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardContainer" id="card17">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+
+                    <div id="cardInner17" class="cardContainerInner">
+                        <div id="cardBack17" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront17" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardContainer" id="card18">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+
+                    <div id="cardInner18" class="cardContainerInner">
+                        <div id="cardBack18" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront18" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardContainer" id="card19">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+
+                    <div id="cardInner19" class="cardContainerInner">
+                        <div id="cardBack19" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront19" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardContainer" id="card20">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+
+                    <div id="cardInner20" class="cardContainerInner">
+                        <div id="cardBack20" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront20" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardContainer" id="card21">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+
+                    <div id="cardInner21" class="cardContainerInner">
+                        <div id="cardBack21" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront21" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardContainer" id="card22">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+
+                    <div id="cardInner22" class="cardContainerInner">
+                        <div id="cardBack22" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront22" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardContainer" id="card23">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+                
+                    <div id="cardInner23" class="cardContainerInner">
+                        <div id="cardBack23" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront23" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="cardRowGrid" id="cardRow3">
+                           
+                <div class="cardContainer" id="card24">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+
+                    <div id="cardInner24" class="cardContainerInner">
+                        <div id="cardBack24" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront24" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardContainer" id="card25">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+
+                    <div id="cardInner25" class="cardContainerInner">
+                        <div id="cardBack25" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront25" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardContainer" id="card26">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+
+                    <div id="cardInner26" class="cardContainerInner">
+                        <div id="cardBack26" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront26" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardContainer" id="card27">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+
+                    <div id="cardInner27" class="cardContainerInner">
+                        <div id="cardBack27" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront27" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardContainer" id="card28">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+
+                    <div id="cardInner28" class="cardContainerInner">
+                        <div id="cardBack28" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront28" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardContainer" id="card29">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+
+                    <div id="cardInner29" class="cardContainerInner">
+                        <div id="cardBack29" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront29" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardContainer" id="card30">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+
+                    <div id="cardInner30" class="cardContainerInner">
+                        <div id="cardBack30" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront30" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardContainer" id="card31">
+
+                    <div class="starAnimation">
+                        <div class="starContainer">
+                            <img class="starImg1" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg2" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg3" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg4" src="img/star.png" alt="bright yellow star">
+                            <img class="starImg5" src="img/star.png" alt="bright yellow star">
+                        </div>
+                    </div>
+
+                    <div id="cardInner31" class="cardContainerInner">
+                        <div id="cardBack31" class="cardBack">
+                            <img src="./img/cardBack.png" alt="back of a card">
+                        </div>
+                        <div id="cardFront31" class="cardFront">
+                            <p>Front</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <aside>
+        <p id="score">Score: 0</p>
+        <p id="attempts">Attempts: 0</p>
+    </aside>
+</body>
+</html>
